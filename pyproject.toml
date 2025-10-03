@@ -1,0 +1,16 @@
+[project]
+name = "repl-nix-workspace"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11"
+dependencies = [
+    "altair>=5.5.0",
+    "graphviz>=0.21",
+    "matplotlib>=3.10.5",
+    "pillow>=11.3.0",
+    "plotly>=6.2.0",
+    "pypdf2>=3.0.1",
+    "requests>=2.32.4",
+    "seaborn>=0.13.2",
+    "streamlit>=1.48.0",
+]
